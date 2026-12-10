@@ -1,0 +1,1233 @@
+{
+  "hospital": {
+    "name": "CityCare Multispeciality Hospital",
+    "city": "Pune"
+  },
+  "total_patients": 25,
+  "patients": [
+    {
+      "patient_id": "PT1001",
+      "name": "Aarav Reddy",
+      "age": 35,
+      "gender": "Male",
+      "blood_group": "A-",
+      "contact": {
+        "phone": "+91-9734036506",
+        "email": "aarav.reddy1@example.com"
+      },
+      "address": {
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "pincode": "510605"
+      },
+      "admission": {
+        "date": "2026-12-08",
+        "discharge_date": null,
+        "department": "Orthopedics",
+        "doctor": "Dr. Sameer Khan",
+        "ward": "ICU",
+        "bed_no": 2,
+        "status": "Critical"
+      },
+      "diagnosis": "Femur fracture",
+      "vitals": {
+        "heart_rate_bpm": 65,
+        "bp_systolic": 113,
+        "bp_diastolic": 79,
+        "temperature_c": 38.0,
+        "spo2_percent": 90
+      },
+      "medications": [
+        {
+          "name": "Ibuprofen 400mg",
+          "frequency": "Thrice daily"
+        }
+      ],
+      "allergies": [],
+      "insurance": {
+        "provider": "None",
+        "covered": true
+      },
+      "billing": {
+        "total_inr": 119000,
+        "paid": false
+      }
+    },
+    {
+      "patient_id": "PT1002",
+      "name": "Vikram Singh",
+      "age": 37,
+      "gender": "Male",
+      "blood_group": "A-",
+      "contact": {
+        "phone": "+91-9507943839",
+        "email": "vikram.singh2@example.com"
+      },
+      "address": {
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "425354"
+      },
+      "admission": {
+        "date": "2026-12-05",
+        "discharge_date": null,
+        "department": "General Medicine",
+        "doctor": "Dr. Sunita Bose",
+        "ward": "Private Room",
+        "bed_no": 39,
+        "status": "Admitted"
+      },
+      "diagnosis": "Typhoid",
+      "vitals": {
+        "heart_rate_bpm": 76,
+        "bp_systolic": 151,
+        "bp_diastolic": 67,
+        "temperature_c": 38.7,
+        "spo2_percent": 98
+      },
+      "medications": [
+        {
+          "name": "Ceftriaxone 1g",
+          "frequency": "Once daily"
+        }
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "insurance": {
+        "provider": "Star Health",
+        "covered": false
+      },
+      "billing": {
+        "total_inr": 217000,
+        "paid": false
+      }
+    },
+    {
+      "patient_id": "PT1003",
+      "name": "Rohan Sharma",
+      "age": 6,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "contact": {
+        "phone": "+91-9398471886",
+        "email": "rohan.sharma3@example.com"
+      },
+      "address": {
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "518859"
+      },
+      "admission": {
+        "date": "2026-12-09",
+        "discharge_date": null,
+        "department": "Pediatrics",
+        "doctor": "Dr. Neelam Joshi",
+        "ward": "General Ward",
+        "bed_no": 24,
+        "status": "Admitted"
+      },
+      "diagnosis": "Viral fever",
+      "vitals": {
+        "heart_rate_bpm": 82,
+        "bp_systolic": 113,
+        "bp_diastolic": 82,
+        "temperature_c": 38.6,
+        "spo2_percent": 100
+      },
+      "medications": [
+        {
+          "name": "Paracetamol syrup",
+          "frequency": "Thrice daily"
+        }
+      ],
+      "allergies": [],
+      "insurance": {
+        "provider": "HDFC Ergo",
+        "covered": true
+      },
+      "billing": {
+        "total_inr": 46000,
+        "paid": false
+      }
+    },
+    {
+      "patient_id": "PT1004",
+      "name": "Meera Nair",
+      "age": 59,
+      "gender": "Female",
+      "blood_group": "O-",
+      "contact": {
+        "phone": "+91-9530747414",
+        "email": "meera.nair4@example.com"
+      },
+      "address": {
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "470187"
+      },
+      "admission": {
+        "date": "2026-12-10",
+        "discharge_date": null,
+        "department": "Orthopedics",
+        "doctor": "Dr. Sameer Khan",
+        "ward": "General Ward",
+        "bed_no": 37,
+        "status": "Admitted"
+      },
+      "diagnosis": "Osteoarthritis",
+      "vitals": {
+        "heart_rate_bpm": 105,
+        "bp_systolic": 120,
+        "bp_diastolic": 78,
+        "temperature_c": 38.4,
+        "spo2_percent": 96
+      },
+      "medications": [
+        {
+          "name": "Paracetamol 500mg",
+          "frequency": "Thrice daily"
+        }
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "insurance": {
+        "provider": "HDFC Ergo",
+        "covered": false
+      },
+      "billing": {
+        "total_inr": 40000,
+        "paid": true
+      }
+    },
+    {
+      "patient_id": "PT1005",
+      "name": "Riya Singh",
+      "age": 64,
+      "gender": "Female",
+      "blood_group": "AB-",
+      "contact": {
+        "phone": "+91-9197613238",
+        "email": "riya.singh5@example.com"
+      },
+      "address": {
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "pincode": "412352"
+      },
+      "admission": {
+        "date": "2026-12-04",
+        "discharge_date": null,
+        "department": "Pulmonology",
+        "doctor": "Dr. Farah Siddiqui",
+        "ward": "General Ward",
+        "bed_no": 11,
+        "status": "Admitted"
+      },
+      "diagnosis": "Pneumonia",
+      "vitals": {
+        "heart_rate_bpm": 110,
+        "bp_systolic": 143,
+        "bp_diastolic": 92,
+        "temperature_c": 38.2,
+        "spo2_percent": 96
+      },
+      "medications": [
+        {
+          "name": "Azithromycin 500mg",
+          "frequency": "Twice daily"
+        }
+      ],
+      "allergies": [
+        "Dust"
+      ],
+      "insurance": {
+        "provider": "None",
+        "covered": false
+      },
+      "billing": {
+        "total_inr": 146000,
+        "paid": true
+      }
+    },
+    {
+      "patient_id": "PT1006",
+      "name": "Nikhil Reddy",
+      "age": 3,
+      "gender": "Male",
+      "blood_group": "A+",
+      "contact": {
+        "phone": "+91-9875340444",
+        "email": "nikhil.reddy6@example.com"
+      },
+      "address": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "469046"
+      },
+      "admission": {
+        "date": "2026-12-02",
+        "discharge_date": "2026-12-05",
+        "department": "Pediatrics",
+        "doctor": "Dr. Neelam Joshi",
+        "ward": "ICU",
+        "bed_no": 20,
+        "status": "Discharged"
+      },
+      "diagnosis": "Bronchiolitis",
+      "vitals": {
+        "heart_rate_bpm": 100,
+        "bp_systolic": 132,
+        "bp_diastolic": 77,
+        "temperature_c": 36.9,
+        "spo2_percent": 92
+      },
+      "medications": [
+        {
+          "name": "Salbutamol nebulization",
+          "frequency": "Thrice daily"
+        }
+      ],
+      "allergies": [
+        "Dust"
+      ],
+      "insurance": {
+        "provider": "Star Health",
+        "covered": false
+      },
+      "billing": {
+        "total_inr": 130000,
+        "paid": true
+      }
+    },
+    {
+      "patient_id": "PT1007",
+      "name": "Sanjay Reddy",
+      "age": 48,
+      "gender": "Male",
+      "blood_group": "AB-",
+      "contact": {
+        "phone": "+91-9976198296",
+        "email": "sanjay.reddy7@example.com"
+      },
+      "address": {
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "418144"
+      },
+      "admission": {
+        "date": "2026-11-23",
+        "discharge_date": null,
+        "department": "Orthopedics",
+        "doctor": "Dr. Sameer Khan",
+        "ward": "General Ward",
+        "bed_no": 31,
+        "status": "Admitted"
+      },
+      "diagnosis": "Femur fracture",
+      "vitals": {
+        "heart_rate_bpm": 95,
+        "bp_systolic": 110,
+        "bp_diastolic": 81,
+        "temperature_c": 38.0,
+        "spo2_percent": 99
+      },
+      "medications": [
+        {
+          "name": "Ibuprofen 400mg",
+          "frequency": "Twice daily"
+        }
+      ],
+      "allergies": [],
+      "insurance": {
+        "provider": "HDFC Ergo",
+        "covered": false
+      },
+      "billing": {
+        "total_inr": 107000,
+        "paid": false
+      }
+    },
+    {
+      "patient_id": "PT1008",
+      "name": "Divya Mehta",
+      "age": 46,
+      "gender": "Female",
+      "blood_group": "B-",
+      "contact": {
+        "phone": "+91-9731832764",
+        "email": "divya.mehta8@example.com"
+      },
+      "address": {
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "457729"
+      },
+      "admission": {
+        "date": "2026-12-09",
+        "discharge_date": null,
+        "department": "Cardiology",
+        "doctor": "Dr. Rajesh Menon",
+        "ward": "ICU",
+        "bed_no": 4,
+        "status": "Admitted"
+      },
+      "diagnosis": "Hypertension",
+      "vitals": {
+        "heart_rate_bpm": 74,
+        "bp_systolic": 104,
+        "bp_diastolic": 67,
+        "temperature_c": 39.1,
+        "spo2_percent": 91
+      },
+      "medications": [
+        {
+          "name": "Amlodipine 5mg",
+          "frequency": "Thrice daily"
+        }
+      ],
+      "allergies": [],
+      "insurance": {
+        "provider": "ICICI Lombard",
+        "covered": false
+      },
+      "billing": {
+        "total_inr": 59000,
+        "paid": true
+      }
+    },
+    {
+      "patient_id": "PT1009",
+      "name": "Kavya Mehta",
+      "age": 30,
+      "gender": "Female",
+      "blood_group": "O-",
+      "contact": {
+        "phone": "+91-9554814084",
+        "email": "kavya.mehta9@example.com"
+      },
+      "address": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "507768"
+      },
+      "admission": {
+        "date": "2026-12-08",
+        "discharge_date": null,
+        "department": "Neurology",
+        "doctor": "Dr. Arvind Pillai",
+        "ward": "ICU",
+        "bed_no": 4,
+        "status": "Critical"
+      },
+      "diagnosis": "Migraine",
+      "vitals": {
+        "heart_rate_bpm": 103,
+        "bp_systolic": 141,
+        "bp_diastolic": 71,
+        "temperature_c": 36.6,
+        "spo2_percent": 95
+      },
+      "medications": [
+        {
+          "name": "Sumatriptan 50mg",
+          "frequency": "Once daily"
+        }
+      ],
+      "allergies": [],
+      "insurance": {
+        "provider": "HDFC Ergo",
+        "covered": true
+      },
+      "billing": {
+        "total_inr": 142000,
+        "paid": false
+      }
+    },
+    {
+      "patient_id": "PT1010",
+      "name": "Rahul Deshmukh",
+      "age": 49,
+      "gender": "Male",
+      "blood_group": "A+",
+      "contact": {
+        "phone": "+91-9800235246",
+        "email": "rahul.deshmukh10@example.com"
+      },
+      "address": {
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "541712"
+      },
+      "admission": {
+        "date": "2026-12-09",
+        "discharge_date": "2026-12-11",
+        "department": "General Medicine",
+        "doctor": "Dr. Vivek Gupta",
+        "ward": "ICU",
+        "bed_no": 16,
+        "status": "Discharged"
+      },
+      "diagnosis": "Typhoid",
+      "vitals": {
+        "heart_rate_bpm": 70,
+        "bp_systolic": 126,
+        "bp_diastolic": 96,
+        "temperature_c": 37.9,
+        "spo2_percent": 96
+      },
+      "medications": [
+        {
+          "name": "Ceftriaxone 1g",
+          "frequency": "Once daily"
+        }
+      ],
+      "allergies": [],
+      "insurance": {
+        "provider": "None",
+        "covered": true
+      },
+      "billing": {
+        "total_inr": 104000,
+        "paid": false
+      }
+    },
+    {
+      "patient_id": "PT1011",
+      "name": "Meera Singh",
+      "age": 4,
+      "gender": "Female",
+      "blood_group": "A+",
+      "contact": {
+        "phone": "+91-9721890096",
+        "email": "meera.singh11@example.com"
+      },
+      "address": {
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "542134"
+      },
+      "admission": {
+        "date": "2026-12-05",
+        "discharge_date": null,
+        "department": "Pediatrics",
+        "doctor": "Dr. Neelam Joshi",
+        "ward": "Private Room",
+        "bed_no": 4,
+        "status": "Admitted"
+      },
+      "diagnosis": "Bronchiolitis",
+      "vitals": {
+        "heart_rate_bpm": 63,
+        "bp_systolic": 137,
+        "bp_diastolic": 95,
+        "temperature_c": 38.0,
+        "spo2_percent": 98
+      },
+      "medications": [
+        {
+          "name": "Salbutamol nebulization",
+          "frequency": "Once daily"
+        }
+      ],
+      "allergies": [],
+      "insurance": {
+        "provider": "Star Health",
+        "covered": true
+      },
+      "billing": {
+        "total_inr": 22000,
+        "paid": true
+      }
+    },
+    {
+      "patient_id": "PT1012",
+      "name": "Rahul Patil",
+      "age": 23,
+      "gender": "Male",
+      "blood_group": "O-",
+      "contact": {
+        "phone": "+91-9379995032",
+        "email": "rahul.patil12@example.com"
+      },
+      "address": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "453546"
+      },
+      "admission": {
+        "date": "2026-11-22",
+        "discharge_date": null,
+        "department": "Pulmonology",
+        "doctor": "Dr. Farah Siddiqui",
+        "ward": "General Ward",
+        "bed_no": 17,
+        "status": "Admitted"
+      },
+      "diagnosis": "Asthma",
+      "vitals": {
+        "heart_rate_bpm": 85,
+        "bp_systolic": 108,
+        "bp_diastolic": 84,
+        "temperature_c": 37.8,
+        "spo2_percent": 91
+      },
+      "medications": [
+        {
+          "name": "Salbutamol inhaler",
+          "frequency": "Once daily"
+        }
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "insurance": {
+        "provider": "Star Health",
+        "covered": true
+      },
+      "billing": {
+        "total_inr": 142000,
+        "paid": true
+      }
+    },
+    {
+      "patient_id": "PT1013",
+      "name": "Sneha Kulkarni",
+      "age": 65,
+      "gender": "Female",
+      "blood_group": "O+",
+      "contact": {
+        "phone": "+91-9756783995",
+        "email": "sneha.kulkarni13@example.com"
+      },
+      "address": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "538659"
+      },
+      "admission": {
+        "date": "2026-12-02",
+        "discharge_date": null,
+        "department": "Cardiology",
+        "doctor": "Dr. Rajesh Menon",
+        "ward": "Private Room",
+        "bed_no": 7,
+        "status": "Admitted"
+      },
+      "diagnosis": "Hypertension",
+      "vitals": {
+        "heart_rate_bpm": 68,
+        "bp_systolic": 116,
+        "bp_diastolic": 72,
+        "temperature_c": 39.2,
+        "spo2_percent": 98
+      },
+      "medications": [
+        {
+          "name": "Amlodipine 5mg",
+          "frequency": "Once daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": {
+        "provider": "ICICI Lombard",
+        "covered": true
+      },
+      "billing": {
+        "total_inr": 188000,
+        "paid": false
+      }
+    },
+    {
+      "patient_id": "PT1014",
+      "name": "Karan Nair",
+      "age": 24,
+      "gender": "Male",
+      "blood_group": "O+",
+      "contact": {
+        "phone": "+91-9147337803",
+        "email": "karan.nair14@example.com"
+      },
+      "address": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "400930"
+      },
+      "admission": {
+        "date": "2026-12-09",
+        "discharge_date": null,
+        "department": "Neurology",
+        "doctor": "Dr. Arvind Pillai",
+        "ward": "ICU",
+        "bed_no": 9,
+        "status": "Critical"
+      },
+      "diagnosis": "Epilepsy",
+      "vitals": {
+        "heart_rate_bpm": 100,
+        "bp_systolic": 116,
+        "bp_diastolic": 75,
+        "temperature_c": 38.7,
+        "spo2_percent": 98
+      },
+      "medications": [
+        {
+          "name": "Levetiracetam 500mg",
+          "frequency": "Thrice daily"
+        }
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "insurance": {
+        "provider": "Star Health",
+        "covered": true
+      },
+      "billing": {
+        "total_inr": 24000,
+        "paid": true
+      }
+    },
+    {
+      "patient_id": "PT1015",
+      "name": "Sanjay Joshi",
+      "age": 73,
+      "gender": "Male",
+      "blood_group": "O-",
+      "contact": {
+        "phone": "+91-9954829815",
+        "email": "sanjay.joshi15@example.com"
+      },
+      "address": {
+        "city": "Nashik",
+        "state": "Maharashtra",
+        "pincode": "410459"
+      },
+      "admission": {
+        "date": "2026-12-07",
+        "discharge_date": null,
+        "department": "Pulmonology",
+        "doctor": "Dr. Farah Siddiqui",
+        "ward": "General Ward",
+        "bed_no": 16,
+        "status": "Admitted"
+      },
+      "diagnosis": "Asthma",
+      "vitals": {
+        "heart_rate_bpm": 102,
+        "bp_systolic": 106,
+        "bp_diastolic": 87,
+        "temperature_c": 38.8,
+        "spo2_percent": 96
+      },
+      "medications": [
+        {
+          "name": "Salbutamol inhaler",
+          "frequency": "Thrice daily"
+        }
+      ],
+      "allergies": [],
+      "insurance": {
+        "provider": "HDFC Ergo",
+        "covered": true
+      },
+      "billing": {
+        "total_inr": 209000,
+        "paid": true
+      }
+    },
+    {
+      "patient_id": "PT1016",
+      "name": "Priya Deshmukh",
+      "age": 8,
+      "gender": "Female",
+      "blood_group": "A-",
+      "contact": {
+        "phone": "+91-9510751046",
+        "email": "priya.deshmukh16@example.com"
+      },
+      "address": {
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "410152"
+      },
+      "admission": {
+        "date": "2026-12-04",
+        "discharge_date": null,
+        "department": "Pediatrics",
+        "doctor": "Dr. Neelam Joshi",
+        "ward": "General Ward",
+        "bed_no": 13,
+        "status": "Admitted"
+      },
+      "diagnosis": "Bronchiolitis",
+      "vitals": {
+        "heart_rate_bpm": 89,
+        "bp_systolic": 122,
+        "bp_diastolic": 84,
+        "temperature_c": 38.9,
+        "spo2_percent": 93
+      },
+      "medications": [
+        {
+          "name": "Salbutamol nebulization",
+          "frequency": "Once daily"
+        }
+      ],
+      "allergies": [],
+      "insurance": {
+        "provider": "HDFC Ergo",
+        "covered": false
+      },
+      "billing": {
+        "total_inr": 89000,
+        "paid": false
+      }
+    },
+    {
+      "patient_id": "PT1017",
+      "name": "Karan Kulkarni",
+      "age": 12,
+      "gender": "Male",
+      "blood_group": "A-",
+      "contact": {
+        "phone": "+91-9380477683",
+        "email": "karan.kulkarni17@example.com"
+      },
+      "address": {
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "446811"
+      },
+      "admission": {
+        "date": "2026-11-24",
+        "discharge_date": null,
+        "department": "Pediatrics",
+        "doctor": "Dr. Neelam Joshi",
+        "ward": "ICU",
+        "bed_no": 7,
+        "status": "Admitted"
+      },
+      "diagnosis": "Bronchiolitis",
+      "vitals": {
+        "heart_rate_bpm": 98,
+        "bp_systolic": 127,
+        "bp_diastolic": 87,
+        "temperature_c": 38.7,
+        "spo2_percent": 95
+      },
+      "medications": [
+        {
+          "name": "Salbutamol nebulization",
+          "frequency": "Twice daily"
+        }
+      ],
+      "allergies": [
+        "Dust"
+      ],
+      "insurance": {
+        "provider": "Star Health",
+        "covered": false
+      },
+      "billing": {
+        "total_inr": 235000,
+        "paid": true
+      }
+    },
+    {
+      "patient_id": "PT1018",
+      "name": "Priya Singh",
+      "age": 43,
+      "gender": "Female",
+      "blood_group": "O-",
+      "contact": {
+        "phone": "+91-9812306873",
+        "email": "priya.singh18@example.com"
+      },
+      "address": {
+        "city": "Nashik",
+        "state": "Maharashtra",
+        "pincode": "432670"
+      },
+      "admission": {
+        "date": "2026-11-30",
+        "discharge_date": "2026-12-02",
+        "department": "Cardiology",
+        "doctor": "Dr. Anita Rao",
+        "ward": "Private Room",
+        "bed_no": 27,
+        "status": "Discharged"
+      },
+      "diagnosis": "Arrhythmia",
+      "vitals": {
+        "heart_rate_bpm": 80,
+        "bp_systolic": 125,
+        "bp_diastolic": 83,
+        "temperature_c": 38.1,
+        "spo2_percent": 93
+      },
+      "medications": [
+        {
+          "name": "Metoprolol 50mg",
+          "frequency": "Twice daily"
+        }
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "insurance": {
+        "provider": "HDFC Ergo",
+        "covered": false
+      },
+      "billing": {
+        "total_inr": 108000,
+        "paid": true
+      }
+    },
+    {
+      "patient_id": "PT1019",
+      "name": "Meera Iyer",
+      "age": 77,
+      "gender": "Female",
+      "blood_group": "AB-",
+      "contact": {
+        "phone": "+91-9952266893",
+        "email": "meera.iyer19@example.com"
+      },
+      "address": {
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "444484"
+      },
+      "admission": {
+        "date": "2026-11-27",
+        "discharge_date": "2026-12-04",
+        "department": "Neurology",
+        "doctor": "Dr. Arvind Pillai",
+        "ward": "Private Room",
+        "bed_no": 33,
+        "status": "Discharged"
+      },
+      "diagnosis": "Epilepsy",
+      "vitals": {
+        "heart_rate_bpm": 102,
+        "bp_systolic": 140,
+        "bp_diastolic": 86,
+        "temperature_c": 36.7,
+        "spo2_percent": 93
+      },
+      "medications": [
+        {
+          "name": "Levetiracetam 500mg",
+          "frequency": "Thrice daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": {
+        "provider": "HDFC Ergo",
+        "covered": true
+      },
+      "billing": {
+        "total_inr": 42000,
+        "paid": true
+      }
+    },
+    {
+      "patient_id": "PT1020",
+      "name": "Arjun Mehta",
+      "age": 76,
+      "gender": "Male",
+      "blood_group": "B-",
+      "contact": {
+        "phone": "+91-9871318048",
+        "email": "arjun.mehta20@example.com"
+      },
+      "address": {
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "pincode": "500658"
+      },
+      "admission": {
+        "date": "2026-11-28",
+        "discharge_date": null,
+        "department": "Pulmonology",
+        "doctor": "Dr. Farah Siddiqui",
+        "ward": "ICU",
+        "bed_no": 26,
+        "status": "Critical"
+      },
+      "diagnosis": "Asthma",
+      "vitals": {
+        "heart_rate_bpm": 75,
+        "bp_systolic": 109,
+        "bp_diastolic": 65,
+        "temperature_c": 39.2,
+        "spo2_percent": 91
+      },
+      "medications": [
+        {
+          "name": "Salbutamol inhaler",
+          "frequency": "Twice daily"
+        }
+      ],
+      "allergies": [],
+      "insurance": {
+        "provider": "HDFC Ergo",
+        "covered": false
+      },
+      "billing": {
+        "total_inr": 17000,
+        "paid": true
+      }
+    },
+    {
+      "patient_id": "PT1021",
+      "name": "Amit Deshmukh",
+      "age": 74,
+      "gender": "Male",
+      "blood_group": "AB+",
+      "contact": {
+        "phone": "+91-9991816852",
+        "email": "amit.deshmukh21@example.com"
+      },
+      "address": {
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "pincode": "543622"
+      },
+      "admission": {
+        "date": "2026-11-22",
+        "discharge_date": null,
+        "department": "Neurology",
+        "doctor": "Dr. Arvind Pillai",
+        "ward": "ICU",
+        "bed_no": 11,
+        "status": "Critical"
+      },
+      "diagnosis": "Epilepsy",
+      "vitals": {
+        "heart_rate_bpm": 107,
+        "bp_systolic": 155,
+        "bp_diastolic": 95,
+        "temperature_c": 37.8,
+        "spo2_percent": 93
+      },
+      "medications": [
+        {
+          "name": "Levetiracetam 500mg",
+          "frequency": "Thrice daily"
+        }
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "insurance": {
+        "provider": "None",
+        "covered": true
+      },
+      "billing": {
+        "total_inr": 75000,
+        "paid": false
+      }
+    },
+    {
+      "patient_id": "PT1022",
+      "name": "Karan Iyer",
+      "age": 58,
+      "gender": "Male",
+      "blood_group": "B+",
+      "contact": {
+        "phone": "+91-9348315126",
+        "email": "karan.iyer22@example.com"
+      },
+      "address": {
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "500411"
+      },
+      "admission": {
+        "date": "2026-11-24",
+        "discharge_date": null,
+        "department": "General Medicine",
+        "doctor": "Dr. Vivek Gupta",
+        "ward": "General Ward",
+        "bed_no": 5,
+        "status": "Admitted"
+      },
+      "diagnosis": "Typhoid",
+      "vitals": {
+        "heart_rate_bpm": 86,
+        "bp_systolic": 126,
+        "bp_diastolic": 86,
+        "temperature_c": 38.1,
+        "spo2_percent": 96
+      },
+      "medications": [
+        {
+          "name": "Ceftriaxone 1g",
+          "frequency": "Once daily"
+        }
+      ],
+      "allergies": [],
+      "insurance": {
+        "provider": "None",
+        "covered": false
+      },
+      "billing": {
+        "total_inr": 236000,
+        "paid": true
+      }
+    },
+    {
+      "patient_id": "PT1023",
+      "name": "Neha Sharma",
+      "age": 67,
+      "gender": "Female",
+      "blood_group": "B-",
+      "contact": {
+        "phone": "+91-9624232414",
+        "email": "neha.sharma23@example.com"
+      },
+      "address": {
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "pincode": "457521"
+      },
+      "admission": {
+        "date": "2026-11-28",
+        "discharge_date": null,
+        "department": "General Medicine",
+        "doctor": "Dr. Sunita Bose",
+        "ward": "Semi-Private",
+        "bed_no": 32,
+        "status": "Under Observation"
+      },
+      "diagnosis": "Typhoid",
+      "vitals": {
+        "heart_rate_bpm": 61,
+        "bp_systolic": 124,
+        "bp_diastolic": 86,
+        "temperature_c": 38.5,
+        "spo2_percent": 96
+      },
+      "medications": [
+        {
+          "name": "Ceftriaxone 1g",
+          "frequency": "Thrice daily"
+        }
+      ],
+      "allergies": [],
+      "insurance": {
+        "provider": "None",
+        "covered": true
+      },
+      "billing": {
+        "total_inr": 164000,
+        "paid": true
+      }
+    },
+    {
+      "patient_id": "PT1024",
+      "name": "Riya Joshi",
+      "age": 3,
+      "gender": "Female",
+      "blood_group": "B+",
+      "contact": {
+        "phone": "+91-9153992714",
+        "email": "riya.joshi24@example.com"
+      },
+      "address": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "468199"
+      },
+      "admission": {
+        "date": "2026-11-21",
+        "discharge_date": "2026-11-24",
+        "department": "Pediatrics",
+        "doctor": "Dr. Neelam Joshi",
+        "ward": "Private Room",
+        "bed_no": 14,
+        "status": "Discharged"
+      },
+      "diagnosis": "Viral fever",
+      "vitals": {
+        "heart_rate_bpm": 89,
+        "bp_systolic": 120,
+        "bp_diastolic": 86,
+        "temperature_c": 38.8,
+        "spo2_percent": 96
+      },
+      "medications": [
+        {
+          "name": "Paracetamol syrup",
+          "frequency": "Twice daily"
+        }
+      ],
+      "allergies": [
+        "Peanuts"
+      ],
+      "insurance": {
+        "provider": "ICICI Lombard",
+        "covered": true
+      },
+      "billing": {
+        "total_inr": 125000,
+        "paid": true
+      }
+    },
+    {
+      "patient_id": "PT1025",
+      "name": "Sanjay Iyer",
+      "age": 12,
+      "gender": "Male",
+      "blood_group": "B-",
+      "contact": {
+        "phone": "+91-9121882877",
+        "email": "sanjay.iyer25@example.com"
+      },
+      "address": {
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "439947"
+      },
+      "admission": {
+        "date": "2026-12-10",
+        "discharge_date": null,
+        "department": "Pediatrics",
+        "doctor": "Dr. Neelam Joshi",
+        "ward": "General Ward",
+        "bed_no": 31,
+        "status": "Admitted"
+      },
+      "diagnosis": "Viral fever",
+      "vitals": {
+        "heart_rate_bpm": 102,
+        "bp_systolic": 107,
+        "bp_diastolic": 78,
+        "temperature_c": 37.8,
+        "spo2_percent": 94
+      },
+      "medications": [
+        {
+          "name": "Paracetamol syrup",
+          "frequency": "Twice daily"
+        }
+      ],
+      "allergies": [],
+      "insurance": {
+        "provider": "Star Health",
+        "covered": true
+      },
+      "billing": {
+        "total_inr": 84000,
+        "paid": true
+      }
+    }
+  ]
+}
